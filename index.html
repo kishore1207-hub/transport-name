@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroStream Logistics | Premium Transport Solutions</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">AeroStream.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tracking">Tracking</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Moving the World,<br>One Shipment at a Time.</h1>
+                <p>Experience the next generation of logistics. Fast, secure, and transparent transport solutions tailored for your global needs.</p>
+                <a href="#services" class="btn btn-primary">Our Services</a>
+            </div>
+
+            <div class="hero-widget glass-card" id="tracking">
+                <h3>Track Your Shipment</h3>
+                <form id="track-form">
+                    <div class="form-group">
+                        <input type="text" id="track-input" class="form-input" placeholder="Enter ID (e.g., TRK001)" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%">Track Now</button>
+                    <div id="track-result" class="status-result">
+                        <p id="track-status-text"></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Global Solutions</h2>
+                <p style="color: var(--text-secondary);">Comprehensive logistics for every scale.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card">
+                    <i class="fa-solid fa-plane-up service-icon"></i>
+                    <h3>Air Freight</h3>
+                    <p>Rapid global delivery with our premium air cargo partners. Best for time-sensitive goods.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass-card">
+                    <i class="fa-solid fa-ship service-icon"></i>
+                    <h3>Ocean Cargo</h3>
+                    <p>Cost-effective solutions for large volume shipments across major ocean routes.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass-card">
+                    <i class="fa-solid fa-truck-fast service-icon"></i>
+                    <h3>Ground Transport</h3>
+                    <p>Reliable last-mile delivery and continental trucking networks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
